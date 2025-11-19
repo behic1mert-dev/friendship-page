@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Friendship in the Past and Today</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #f0f4ff, #fef6ff);
+      color: #222;
+      line-height: 1.6;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 24px;
+      background: #ffffff;
+      border-radius: 18px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      margin-bottom: 32px;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 20px;
+    }
+
+    header .text {
+      flex: 1 1 260px;
+    }
+
+    header h1 {
+      font-size: 2.3rem;
+      margin-bottom: 8px;
+      color: #111827;
+    }
+
+    header p {
+      color: #4b5563;
+      font-size: 0.98rem;
+    }
+
+    header .hero-image {
+      flex: 0 1 260px;
+      display: flex;
+      justify-content: center;
+    }
+
+    header .hero-image img {
+      width: 100%;
+      max-width: 260px;
+      border-radius: 18px;
+      object-fit: cover;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin: 24px 0 10px;
+      color: #111827;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: #6b7280;
+      margin-bottom: 10px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 10px;
+    }
+
+    .card {
+      background: #f9fafb;
+      border-radius: 16px;
+      padding: 18px 18px 14px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #374151;
+      margin-bottom: 8px;
+    }
+
+    .highlight {
+      background: #eef2ff;
+      border-left: 4px solid #6366f1;
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin-top: 16px;
+      font-size: 0.95rem;
+      color: #111827;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .gallery figure {
+      margin: 0;
+      position: relative;
+      overflow: hidden;
+      border-radius: 14px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery figure:hover img {
+      transform: scale(1.05);
+    }
+
+    .gallery figcaption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 6px 10px;
+      font-size: 0.78rem;
+      background: linear-gradient(to top, rgba(0,0,0,0.65), rgba(0,0,0,0));
+      color: #f9fafb;
+    }
+
+    .section-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #9ca3af;
+      margin-bottom: 4px;
+    }
+
+    .steps {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .step {
+      background: #f9fafb;
+      border-radius: 14px;
+      padding: 10px 12px;
+      border: 1px dashed #d1d5db;
+      font-size: 0.9rem;
+      color: #374151;
+    }
+
+    .step span {
+      display: inline-block;
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 3px 7px;
+      border-radius: 999px;
+      background: #e0f2fe;
+      color: #0369a1;
+      margin-bottom: 4px;
+    }
+
+    footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid #e5e7eb;
+      font-size: 0.85rem;
+      color: #6b7280;
+      text-align: center;
+    }
+
+    @media (max-width: 800px) {
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .steps {
+        grid-template-columns: 1fr;
+      }
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      header .hero-image {
+        width: 100%;
+        justify-content: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="text">
+        <div class="section-label">Reflective Comparison</div>
+        <h1>Friendship in the Past and Today</h1>
+        <p>
+          This page compares how friendships were formed in the past with how
+          they are built in the digital age today. The text is written at a
+          clear, non-native English level that is suitable for school projects.
+        </p>
+      </div>
+      <div class="hero-image">
+        <!-- NEW main image -->
+        <img src="yeni1.png" alt="Modern friends using digital devices" />
+      </div>
+    </header>
+
+    <section>
+      <h2>The Main Idea</h2>
+      <p class="subtitle">
+        How have human connections moved from streets and playgrounds to
+        screens and apps?
+      </p>
+      <div class="highlight">
+        Friendship has always been an important part of human life, but the way
+        people build and maintain friendships has changed a lot from the past to
+        today. In the past, friendships were usually formed face-to-face.
+        Today, however, digital tools and social media shape many of our
+        relationships.
+      </div>
+    </section>
+
+    <section>
+      <h2>Step 1 – Past Friendships</h2>
+      <p class="subtitle">Slow journeys, real places, deep conversations.</p>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>How friendships grew in the past</h3>
+          <p>
+            In earlier times, people lived closer to each other and met more
+            often in real places. Children played outside in the streets,
+            neighbors gathered in front of their houses, and families visited
+            one another without needing an appointment. Because communication
+            tools were limited, every meeting felt special and meaningful.
+          </p>
+          <p>
+            The time people spent together strengthened their relationships.
+            They talked for hours, shared daily problems, and helped each other
+            in difficult situations. As a result, friendships in the past were
+            often deeper, more sincere, and more patient.
+          </p>
+        </article>
+
+        <div class="gallery">
+          <!-- OLD images -->
+          <figure>
+            <img src="eski1.jpg" alt="Children playing outside in the past" />
+            <figcaption>Children playing outside together</figcaption>
+          </figure>
+          <figure>
+            <img src="eski2.jpg" alt="Neighbors meeting and talking" />
+            <figcaption>Neighbors meeting and having long talks</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Step 2 – Friendships Today</h2>
+      <p class="subtitle">
+        Global connections, fast messages, and online communication.
+      </p>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>How digital tools shape friendship</h3>
+          <p>
+            Today, friendships are strongly influenced by digital communication.
+            Social media, messaging applications, and video calls allow people
+            to stay connected even when they live in different cities or
+            countries. It is possible to meet friends from all around the world,
+            share experiences instantly, and send a message in just a few
+            seconds.
+          </p>
+          <p>
+            Digital communication also helps shy or very busy people make
+            friends more easily. In this way, modern friendships have a global
+            reach and a much faster rhythm than in the past.
+          </p>
+        </article>
+
+        <div class="gallery">
+          <!-- NEW images -->
+          <figure>
+            <img src="yeni2.png" alt="Friends taking a selfie together" />
+            <figcaption>Friends sharing moments on social media</figcaption>
+          </figure>
+          <figure>
+            <img src="yeni1.png" alt="Young people using smartphones" />
+            <figcaption>Messages and apps keeping people connected</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Step 3 – Problems of Digital Friendship</h2>
+      <p class="subtitle">
+        Fast messages, comparison pressure, and possible misunderstandings.
+      </p>
+
+      <div class="card">
+        <p>
+          Even though technology makes communication easier, it also brings some
+          problems. Quick messages sometimes take the place of long and deep
+          conversations. People may answer without thinking, and this can make
+          communication feel less sincere.
+        </p>
+        <p>
+          Social media also creates pressure, because many people compare
+          themselves with others or try to show only the best parts of their
+          lives. Friendships may look strong on the screen but weak in real
+          life. In addition, misunderstandings happen more easily online, since
+          we cannot always see facial expressions or hear tone of voice.
+        </p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <span>1</span>
+          Quick, short messages may replace long conversations.
+        </div>
+        <div class="step">
+          <span>2</span>
+          Social media can create comparison pressure and jealousy.
+        </div>
+        <div class="step">
+          <span>3</span>
+          Misunderstandings increase when we cannot see or hear each other.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>What Never Changes</h2>
+      <p class="subtitle">
+        The real base of friendship: support, joy, and trust.
+      </p>
+
+      <div class="card">
+        <p>
+          Even though the style of friendship has changed over time, the main
+          purpose of friendship is still the same. Real friends support each
+          other, share both joy and sadness, and stand together during hard
+          times. Whether friendships are formed face-to-face or through digital
+          tools, honesty, trust, and kindness remain the most important values.
+        </p>
+        <p>
+          Technology may shape how we communicate, but it cannot replace the
+          feeling of being truly understood by a good friend. This strong
+          emotional connection is the heart of every real friendship, in the
+          past and today.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      Friendship in the Past and Today – created as a school project on
+      changing human relationships in the digital age.
+    </footer>
+  </div>
+</body>
+</html>
